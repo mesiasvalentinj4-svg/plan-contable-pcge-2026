@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descarga Gratis · Calculadora de Gratificación Diciembre 2026 · Aula Contable</title>
+  <meta name="description" content="Descarga gratis la Calculadora Oficial de Gratificación Diciembre 2026 de Aula Contable (Excel actualizado con RMV S/ 1,230 y Asignación Familiar S/ 123)." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 80% 10%, rgba(0, 167, 231, 0.25), transparent 50%),
+                  linear-gradient(160deg, #001124 0%, #001B3A 55%, #02254B 100%);
+      color: #F8FAFC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: #FFFFFF;
+      color: #0F2233;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      border-top: 6px solid #00A7E7;
+    }
+    .head {
+      background: #001B3A;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 4px solid #B5DC33;
+    }
+    .head img { height: 34px; width: auto; display: block; }
+    .tag {
+      background: rgba(181, 220, 51, 0.18);
+      border: 1px solid #B5DC33;
+      color: #D9F99D;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .body { padding: 26px 24px; text-align: center; }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ECFCCB;
+      color: #365314;
+      border: 1px solid #BEF264;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 22px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: #001B3A;
+      margin-bottom: 8px;
+    }
+    p.sub {
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.45;
+      margin-bottom: 22px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: linear-gradient(90deg, #00A7E7, #006FA3);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      box-shadow: 0 10px 25px rgba(0, 167, 231, 0.35);
+      transition: transform 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .meta {
+      margin-top: 18px;
+      background: #F1F7FB;
+      border: 1px solid #D3DEE7;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: left;
+      font-size: 13px;
+      color: #1E293B;
+      line-height: 1.5;
+    }
+    .meta strong { color: #001B3A; }
+    .foot {
+      background: #F8FAFC;
+      border-top: 1px solid #E2E8F0;
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 12px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="head">
+      <img src="./logo.png" alt="Aula Contable" />
+      <span class="tag">EXCEL GRATIS 2026</span>
+    </header>
+    <section class="body">
+      <div class="status" id="dl-status">Iniciando descarga automática...</div>
+      <h1>Calculadora de Gratificación<br>Diciembre 2026</h1>
+      <p class="sub">
+        Revisa tu gratificación o la de tu planilla en 1 minuto. Si la descarga no comenzó sola, toca el botón de abajo:
+      </p>
+      <a
+        id="dl-btn"
+        class="btn"
+        href="../Calculadora_de_gratificacion_diciembre_2026_-_Aula_Contable.xlsx"
+        download="Calculadora_de_gratificacion_diciembre_2026_-_Aula_Contable.xlsx"
+      >
+        <span>⬇</span>
+        <span>Descargar Calculadora Excel (.xlsx)</span>
+      </a>
+      <div class="meta">
+        <div><strong>✔ Actualizado 2026:</strong> RMV S/ 1,230 · Asignación Familiar S/ 123</div>
+        <div><strong>✔ Incluye:</strong> Horas extras (≥ 3 meses), EsSalud 9% / EPS 6.75% y REMYPE</div>
+        <div><strong>⏰ Plazo legal:</strong> Hasta el martes 15 de diciembre de 2026</div>
+      </div>
+    </section>
+    <footer class="foot">
+      Aula Contable · Curso Beneficios Sociales &amp; Diplomado en Recursos Humanos
+    </footer>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var btn = document.getElementById("dl-btn");
+      var st = document.getElementById("dl-status");
+      setTimeout(function () {
+        var a = document.createElement("a");
+        a.href = btn.getAttribute("href");
+        a.setAttribute("download", "Calculadora_de_gratificacion_diciembre_2026_-_Aula_Contable.xlsx");
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        st.textContent = "✔ Archivo listo para abrir en Excel";
+      }, 350);
+    });
+  </script>
+</body>
+</html>
